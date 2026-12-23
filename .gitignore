@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+build/
+build_*/
+dist/
+dist_*/
+release/
+_research/
+screenshots_v2/
+*.part
+*.log
+.pytest_cache/
+.DS_Store

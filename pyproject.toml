@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jkbms-monitor"
+version = "1.0.0"
+description = "Read-only Windows desktop monitor for JK BMS over Bluetooth LE"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+dependencies = [
+  "PySide6-Essentials>=6.7,<7",
+  "bleak>=0.22,<4",
+  "typing_extensions>=4.7",
+]
+
+[project.gui-scripts]
+jkbms-monitor = "jkbms_monitor.app:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
